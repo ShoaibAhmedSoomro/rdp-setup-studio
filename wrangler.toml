@@ -1,6 +1,0 @@
-# Static site on Cloudflare Workers: `npx wrangler deploy`
-name = "rdp-setup-studio"
-compatibility_date = "2026-10-01"
-
-[assets]
-directory = "."
